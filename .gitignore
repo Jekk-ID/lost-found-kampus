@@ -2,3 +2,5 @@ config/koneksi.php
 .DS_Store
 Thumbs.db
 .vscode/
+uploads/*
+!uploads/.gitkeep
